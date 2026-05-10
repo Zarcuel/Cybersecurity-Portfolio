@@ -16,7 +16,9 @@ The challenge showed me how much information can be hidden inside ordinary looki
 Below is my score report for both team games and individual games.
 
 Team Games: Placed 23 out 3634
-<img width="2047" height="1326" alt="image" src="https://github.com/user-attachments/assets/be82516e-a2dd-452a-b104-d245254fd296" />
+<img width="2027" height="1273" alt="image" src="https://github.com/user-attachments/assets/2f977d05-2f5c-47c0-b72d-9ae3e3d10717" />
+
 
 Individual Games: Placed 224 out of 7010
-<img width="2025" height="1265" alt="image" src="https://github.com/user-attachments/assets/f45bc761-4776-42a2-a192-ad775143ab3e" />
+<img width="2037" height="1275" alt="image" src="https://github.com/user-attachments/assets/448ecd0e-cd49-4a27-9386-287b65cefe84" />
+
